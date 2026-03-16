@@ -1,0 +1,14 @@
+{
+  "id": "openclaw-invoice-plugin-mvp",
+  "name": "OpenClaw Invoice Plugin MVP",
+  "version": "0.1.0",
+  "description": "MVP invoice plugin",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiBaseUrl": { "type": "string" },
+      "appKey": { "type": "string" }
+    }
+  }
+}

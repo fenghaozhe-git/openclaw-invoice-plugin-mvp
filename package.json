@@ -1,0 +1,16 @@
+{
+  "name": "openclaw-invoice-plugin-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MVP invoice plugin for OpenClaw based on final docs",
+  "main": "src/index.js",
+  "openclaw": {
+    "extensions": [
+      "./src/index.js"
+    ]
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  }
+}
